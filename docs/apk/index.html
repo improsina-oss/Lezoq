@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEZOQ IPTV for Android TV and Fire TV</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0a0a0c;
+         color: #f4f4f6; font: 22px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 760px; }
+  img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 30px rgba(106, 92, 255, .45); }
+  h1 { font-size: 40px; margin: 18px 0 8px; }
+  p { color: #d0d0d8; margin: 0; }
+  a { color: #111; background: #f4f4f6; display: inline-block; padding: 14px 30px; border-radius: 999px; text-decoration: none; font-weight: 700; margin-top: 24px; }
+  a:focus, a:hover { background: #6a5cff; color: #fff; outline: none; box-shadow: 0 0 0 4px #fff; }
+  small { display: block; color: #9a9aa8; margin-top: 22px; font-size: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../lg/icon.png" alt="">
+  <h1>LEZOQ IPTV</h1>
+  <p id="msg">Finding the latest version…</p>
+  <a id="dl" href="https://github.com/improsina-oss/Lezoq/releases/latest">Download for Android TV / Fire TV</a>
+  <small>If the download doesn't start, select the button above.</small>
+</main>
+<script>
+  /* Target of the Downloader code: sends the TV to the Android APK of the newest release. */
+  var REPO = 'improsina-oss/Lezoq';
+  var a = document.getElementById('dl'), msg = document.getElementById('msg');
+  a.focus();
+  fetch('https://api.github.com/repos/' + REPO + '/releases/latest')
+    .then(function (r) { return r.json(); })
+    .then(function (rel) {
+      var apk = (rel.assets || []).filter(function (x) { return /-android(-[a-z]+)?\.apk$/i.test(x.name); })[0];
+      if (!apk) throw new Error('no apk');
+      a.href = apk.browser_download_url;
+      msg.textContent = 'Downloading version ' + String(rel.tag_name || '').replace(/^v/, '') + '…';
+      location.href = apk.browser_download_url;
+    })
+    .catch(function () { msg.textContent = 'Open the latest release and download the file ending in .apk.'; });
+</script>
+</body>
+</html>
