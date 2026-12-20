@@ -12,21 +12,21 @@
       "id": "com.lezoq.iptv",
       "title": "LEZOQ IPTV",
       "iconUri": "https://improsina-oss.github.io/Lezoq/lg/icon.png",
-      "manifestUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.5/com.lezoq.iptv.manifest.json",
+      "manifestUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.6/com.lezoq.iptv.manifest.json",
       "manifest": {
         "id": "com.lezoq.iptv",
-        "version": "1.6.5",
+        "version": "1.6.6",
         "type": "web",
         "title": "LEZOQ IPTV",
         "appDescription": "IPTV player for your own Xtream Codes subscription",
         "iconUri": "https://improsina-oss.github.io/Lezoq/lg/icon.png",
         "sourceUrl": "https://github.com/improsina-oss/Lezoq",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.5/LezoqIPTV-v1.6.5-lg-webos.ipk",
+        "ipkUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.6/LezoqIPTV-v1.6.6-lg-webos.ipk",
         "ipkHash": {
-          "sha256": "965c3a0518e980129a8d837c2f514ee8bbfdafe0cdb4296ba6130dbebc871b4d"
+          "sha256": "c8a91efebe2fc91b12a198b70df856ddbf5b334c7b2e7bb1496ab3f6a50a705e"
         },
-        "ipkSize": 661116
+        "ipkSize": 665738
       },
       "pool": "non-free",
       "shortDescription": "Netflix-style IPTV player for your own Xtream Codes subscription. Contains no channels. Personal use only.",
