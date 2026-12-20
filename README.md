@@ -76,10 +76,10 @@ with a computer on the same Wi-Fi; after that, installing and updating happens o
 > **Developer Mode runs out.** The Developer Mode app shows the time left as *Remain Session*. Press **Extend**
 > before it ends, or the TV removes the apps installed this way.
 
-Prefer the file? Install `LezoqIPTV-vX.Y.Z-lg-webos.ipk` from the [latest release](https://github.com/improsina-oss/Lezoq/releases/latest) with webOS Dev Manager.
+Prefer the file? Install [`LezoqIPTV-lg-webos.ipk`](https://github.com/improsina-oss/Lezoq/releases/latest/download/LezoqIPTV-lg-webos.ipk) from the latest release with webOS Dev Manager.
 
 ### Windows PC
-1. Download `LezoqIPTV-vX.Y.Z-windows.zip` from the [latest release](https://github.com/improsina-oss/Lezoq/releases/latest).
+1. Download `LezoqIPTV-windows.zip` from the [latest release](https://github.com/improsina-oss/Lezoq/releases/latest).
 2. Right-click it → **Extract All…** and keep the folder.
 3. Open **`LezoqIPTV.exe`**. If Windows says it protected your PC, click **More info → Run anyway**.
 

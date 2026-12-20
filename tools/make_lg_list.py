@@ -1,4 +1,4 @@
-# Usage: python3 tools/make_lg_list.py path/to/LezoqIPTV-v1.6.5-lg-webos.ipk 1.6.5
+# Usage: python3 tools/make_lg_list.py path/to/LezoqIPTV-lg-webos.ipk 1.6.6
 """Writes docs/lg/apps.json (the list the LG Homebrew Channel reads) and com.lezoq.iptv.manifest.json
 (upload that one to the same GitHub release as the .ipk). Run it again for every new LG version."""
 import hashlib, json, os, sys
@@ -6,7 +6,8 @@ import hashlib, json, os, sys
 REPO = 'improsina-oss/Lezoq'
 PAGES = 'https://improsina-oss.github.io/Lezoq'
 ipk, version = sys.argv[1], sys.argv[2].lstrip('v')
-name = f'LezoqIPTV-v{version}-lg-webos.ipk'
+name = 'LezoqIPTV-lg-webos.ipk'  # same name in every release
+# The list points at the tagged release (not /latest/) so the size and hash always match the file.
 if os.path.basename(ipk) != name:
     sys.exit(f'Name the file {name} (that is the name it must have in the release).')
 data = open(ipk, 'rb').read()
