@@ -12,7 +12,7 @@
       "id": "com.lezoq.iptv",
       "title": "LEZOQ IPTV",
       "iconUri": "https://improsina-oss.github.io/Lezoq/lg/icon.png",
-      "manifestUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.6/com.lezoq.iptv.manifest.json",
+      "manifestUrl": "https://github.com/improsina-oss/Lezoq/releases/latest/download/com.lezoq.iptv.manifest.json",
       "manifest": {
         "id": "com.lezoq.iptv",
         "version": "1.6.6",
@@ -22,7 +22,7 @@
         "iconUri": "https://improsina-oss.github.io/Lezoq/lg/icon.png",
         "sourceUrl": "https://github.com/improsina-oss/Lezoq",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/improsina-oss/Lezoq/releases/download/v1.6.6/LezoqIPTV-lg-webos.ipk",
+        "ipkUrl": "https://github.com/improsina-oss/Lezoq/releases/latest/download/LezoqIPTV-lg-webos.ipk",
         "ipkHash": {
           "sha256": "c8a91efebe2fc91b12a198b70df856ddbf5b334c7b2e7bb1496ab3f6a50a705e"
         },

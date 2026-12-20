@@ -7,11 +7,12 @@ REPO = 'improsina-oss/Lezoq'
 PAGES = 'https://improsina-oss.github.io/Lezoq'
 ipk, version = sys.argv[1], sys.argv[2].lstrip('v')
 name = 'LezoqIPTV-lg-webos.ipk'  # same name in every release
-# The list points at the tagged release (not /latest/) so the size and hash always match the file.
+# Everything points at the release marked Latest, so no address holds a version. Upload the new .ipk and push
+# the new list together: until both are done the size and hash don't match and LG TVs refuse the install.
 if os.path.basename(ipk) != name:
     sys.exit(f'Name the file {name} (that is the name it must have in the release).')
 data = open(ipk, 'rb').read()
-rel = f'https://github.com/{REPO}/releases/download/v{version}'
+rel = f'https://github.com/{REPO}/releases/latest/download'
 manifest = {
     'id': 'com.lezoq.iptv', 'version': version, 'type': 'web', 'title': 'LEZOQ IPTV',
     'appDescription': 'IPTV player for your own Xtream Codes subscription',

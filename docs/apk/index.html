@@ -37,7 +37,7 @@
       var apk = (rel.assets || []).filter(function (x) { return /-android(-[a-z]+)?\.apk$/i.test(x.name); })[0];
       if (!apk) throw new Error('no apk');
       a.href = apk.browser_download_url;
-      msg.textContent = 'Downloading version ' + String(rel.tag_name || '').replace(/^v/, '') + '…';
+      msg.textContent = 'Downloading the latest version…';
       location.href = apk.browser_download_url;
     })
     .catch(function () { msg.textContent = 'Downloading the latest version…'; location.href = FIXED; });
